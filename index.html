@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071923">
+<title>维京战士 | 角色设计与动画短片</title>
+<meta name="description" content="走近顶船船长哈尔、铁锅勇士托克和雷锤手蕾娜，观看低多边形动画短片《一个都不能落下》。">
+<link rel="icon" href="art/helmet.svg">
+<link rel="preload" as="image" href="art/56.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header>
+<div class="bar">
+<a href="#home" class="brand" aria-label="维京战士首页"><img src="art/helmet.svg" alt="">VIKING</a>
+<nav aria-label="主导航" id="links">
+<a href="#home" aria-current="location">首页</a>
+<a href="#crew">角色图鉴</a>
+<a href="#design">设计解析</a>
+<a href="#story">动画分镜</a>
+</nav>
+<a class="pdf" href="viking-warriors.pdf" download="维京战士_角色设计作品集.pdf"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载作品集</a>
+<button id="menu" aria-controls="links" aria-label="导航菜单" aria-expanded="false"><span></span><span></span></button>
+</div>
+</header>
+<main>
+<section id="home">
+<div class="scene"><img src="art/56.webp" alt="哈尔从龙首长船上探出身，把红布缠绕的斧柄递给浮冰上的幼鸟。"></div>
+<div class="hero-copy">
+<div class="eyebrow"><span class="rune"></span>VIKING WARRIORS</div>
+<h1><img src="art/title.svg" alt="维京战士"></h1>
+<p>一位把船顶在头上的船长，一个闭着眼守夜的伙夫，<br class="wide">还有一位被雷锤举上天的铁匠学徒。</p>
+<button class="play" data-play="0"><i></i>观看短片<span>00:19</span></button>
+</div>
+<a class="down" href="#crew" aria-label="浏览角色图鉴"><svg width="32" height="24" viewBox="0 0 32 24"><path fill="currentColor" opacity=".5" d="M2 1 16 7 30 1 16 12Z"/><path fill="currentColor" d="M2 10 16 16 30 10 16 21Z"/></svg></a>
+</section>
+<section class="chapter" id="crew">
+<div class="heading"><h2>角色图鉴</h2><div>CHARACTERS</div></div>
+<div class="roster">
+<button class="portrait" data-who="0" aria-label="查看顶船船长哈尔的设定"><img src="art/hal.webp" alt="头顶龙船的橙胡子船长"><span><small>顶船船长</small><strong>哈尔 <b>HAL</b></strong></span><i></i></button>
+<button class="portrait" data-who="1" aria-label="查看铁锅勇士托克的设定"><img src="art/tork.webp" alt="戴着铁锅、手持硬面包的托克"><span><small>铁锅勇士</small><strong>托克 <b>TORK</b></strong></span><i></i></button>
+<button class="portrait" data-who="2" aria-label="查看雷锤手蕾娜的设定"><img src="art/rena.webp" alt="戴牛角盔、手握雷锤的蕾娜"><span><small>雷锤手</small><strong>蕾娜 <b>RENA</b></strong></span><i></i></button>
+</div>
+</section>
+<section class="chapter" id="design">
+<div class="heading"><h2>设计解析</h2><div>CHARACTER DESIGN</div></div>
+<div class="tabs" aria-label="选择哈尔的设计细节">
+<button aria-pressed="true">角色三视图</button><button aria-pressed="false">比例与配色</button><button aria-pressed="false">道具与搭档</button><button aria-pressed="false">动作设计</button>
+</div>
+<div id="details" aria-live="polite">
+<article class="turn">
+<div class="info"><h3>哈尔的船帽</h3><p>哈尔曾在岸上目送自己的船远去。如今只要还有人没上船，船就留在他头上。海鸥白点站得最高，替他看清最后一个落单的人。</p></div>
+<button class="zoom" data-art="51" aria-label="放大哈尔三视图"><img src="art/51.webp" loading="lazy" alt="哈尔正面、侧面与背面造型"></button>
+</article>
+<article class="pair" hidden>
+<button class="zoom" data-art="hal" aria-label="放大哈尔正面造型"><img src="art/hal.webp" loading="lazy" alt="哈尔正面造型"></button>
+<div class="info"><h3>船帽占了近一半身高</h3><p>从靴底量到龙角尖，船帽约占总高的 49%。宽大的帽沿压低了哈尔的眉头，让他看起来很严厉。救援时，他摘下船帽，眉梢也跟着柔和下来。</p>
+<div class="colors"><span>峡湾青<b>#146675</b></span><span>焰橙<b>#E96019</b></span><span>栗棕<b>#74371E</b></span><span>琥珀金<b>#F7B72A</b></span><span>信号红<b>#E32B21</b></span></div></div>
+</article>
+<article class="pair" hidden>
+<button class="zoom" data-art="55" aria-label="放大船帽、海鸥与斧头"><img src="art/55.webp" loading="lazy" alt="金翼盾龙首船、海鸥白点和红柄斧"></button>
+<div class="info"><h3>一条红围巾，分成两半</h3><h4>金翼盾与龙首</h4><p>船帽展开时，白点从帽顶飞上龙首。盾上的金色双翼一直朝外，让人一眼就能认出这艘船。</p><h4>白点的红领巾</h4><p>哈尔把一半围巾系在白点颈上。隔着海浪，船员也能看见它在报信。</p><h4>留给小爪子的斧柄</h4><p>另一半围巾在柄尾绕了三圈。哈尔翻腕收住斧刃，露出的红布正够一双小爪子抓稳。</p></div>
+</article>
+<article class="acting" hidden>
+<h3>冲得快，接得轻</h3>
+<div id="motion"></div>
+</article>
+</div>
+</section>
+<section class="chapter" id="story">
+<div class="heading"><h2>动画分镜</h2><div>STORYBOARD</div></div>
+<div class="storytop"><h3>一个都不能落下</h3><button data-play="0"><i></i>播放完整短片</button></div>
+<div id="shots"></div>
+</section>
+</main>
+<footer><a class="brand" href="#home"><img src="art/helmet.svg" alt="">VIKING</a><span>维京战士 · 角色创意设计</span><a href="#home">回到顶部</a></footer>
+<dialog id="viewer" aria-labelledby="modal-title">
+<div class="modal-head"><h2 id="modal-title"></h2><button class="close" aria-label="关闭"></button></div>
+<div class="content"></div>
+</dialog>
+</body></html>
